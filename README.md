@@ -2,6 +2,16 @@
 
 Sistema de Evaluación Hidrológica e Impacto Pluvial · Equipo 3
 
+5IV8
+
+Cerón Flores Regina
+
+Mendoza Calvillo Diego
+
+Sánchez Salazar Osvaldo
+
+Sandoval Quezada Eric Enrique
+
 Node.js + Express en el servidor, **PostgreSQL** (Supabase) como base de datos y HTML, CSS y JavaScript en el
 navegador. Implementa RF-WEB-01 a RF-WEB-08 y RF-ADM-01 a RF-ADM-07. Los datos se validan en el navegador con
 `public/js/validaciones.js` y el servidor vuelve a validarlos con ese mismo archivo antes de guardar en la base.
